@@ -46,3 +46,10 @@ Electronics and Communication Engineering (ECE) Student
 
 ## 10. Project Status
 Completed – Wokwi Simulation
+## 11. Circuit Simulation Screenshots
+
+### Dark Condition – LED ON
+
+### Bright Condition – LED OFF
+
+## 12. Simulation Video
