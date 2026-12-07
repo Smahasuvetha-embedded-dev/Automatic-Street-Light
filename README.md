@@ -53,4 +53,4 @@ Completed – Wokwi Simulation
 ### Bright Condition – LED OFF
 ![LED OFF in Bright Condition](LED-OFF-Bright.jpeg)
 ## 12. Simulation Video
-[Watch the Simulation Video]([Watch the Simulation Video]([Watch the Simulation Video](.mp4)
+[Watch the Simulation Video]([Watch the Simulation Video]([Watch the Simulation Video](Street-Light-Working-Demo.mp4)
