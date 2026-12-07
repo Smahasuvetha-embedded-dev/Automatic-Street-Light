@@ -49,7 +49,8 @@ Completed – Wokwi Simulation
 ## 11. Circuit Simulation Screenshots
 
 ### Dark Condition – LED ON
-
+![LED ON in Dark Condition](LED-ON-Dark.jpeg)
 ### Bright Condition – LED OFF
-
+![LED OFF in Bright Condition](LED-OFF-Bright.jpeg)
 ## 12. Simulation Video
+[Watch the Simulation Video](.mp4)
